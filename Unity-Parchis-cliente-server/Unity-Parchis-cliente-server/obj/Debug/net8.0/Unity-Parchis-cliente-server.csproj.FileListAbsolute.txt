@@ -1,0 +1,14 @@
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\bin\Debug\net8.0\Unity-Parchis-cliente-server.exe
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\bin\Debug\net8.0\Unity-Parchis-cliente-server.deps.json
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\bin\Debug\net8.0\Unity-Parchis-cliente-server.runtimeconfig.json
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\bin\Debug\net8.0\Unity-Parchis-cliente-server.dll
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\bin\Debug\net8.0\Unity-Parchis-cliente-server.pdb
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\Unity-Parchis-cliente-server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\Unity-Parchis-cliente-server.AssemblyInfoInputs.cache
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\Unity-Parchis-cliente-server.AssemblyInfo.cs
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\Unity-Parchis-cliente-server.csproj.CoreCompileInputs.cache
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\Unity-Parchis-cliente-server.dll
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\refint\Unity-Parchis-cliente-server.dll
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\Unity-Parchis-cliente-server.pdb
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\Unity-Parchis-cliente-server.genruntimeconfig.cache
+C:\Users\Xavi\source\repos\Unity-Parchis-cliente-server\Unity-Parchis-cliente-server\obj\Debug\net8.0\ref\Unity-Parchis-cliente-server.dll
